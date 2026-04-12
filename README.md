@@ -9,7 +9,7 @@
 
 ## Instrucciones para ejecutar el programa
 - Tener instalado JFLAP 7.1 o superior.
-- Abrir el Proyecto Final.jff que incluye este repositorio.
+- Abrir el "Proyecto Final.jff" que incluye este repositorio.
 - Ingresar la cadena de 42 caracteres en la cinta 1 o "input 1".
 
 ## Retos afrontados
